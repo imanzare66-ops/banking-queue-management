@@ -72,4 +72,4 @@ Typical infrastructure components include:
 
 6. Documentation Scope
 
-This repository presents a conceptual and independent technical portfolio. It does not contain proprietary software, internal banking configurations, customer information, or confidential infrastructure details.l.
+This repository presents a conceptual and independent technical portfolio. It does not contain proprietary software, internal banking configurations, customer information, or confidential infrastructure details.
