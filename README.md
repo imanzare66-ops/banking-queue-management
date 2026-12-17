@@ -1,55 +1,47 @@
-Banking Queue Management Systems
 
-About Me
+# Banking Queue Management System
 
-I am an IT Operations Specialist with practical experience in banking queue management systems, branch technology operations, kiosk deployment, hardware integration, and technical support.
+## Overview
 
-My professional experience focuses on managing and supporting queue management infrastructure across multiple bank branches.
+This project documents the IT infrastructure, deployment, configuration, and technical support activities involved in banking queue management environments.
 
-Areas of Expertise
+It focuses on Windows-based systems, kiosk hardware, network connectivity, database operations, and branch IT support.
 
-- Banking Queue Management Systems
-- Queue Kiosk Deployment and Configuration
-- Touchscreen Monitor Integration
-- Thermal Receipt Printer Configuration
+## Project Scope
+
+- Windows 10 and Windows 11 deployment
+- Kiosk hardware configuration
+- Queue management system operations
+- Active Directory and Windows Server administration
+- Network connectivity and troubleshooting
+- SQL Server fundamentals
+- IT operations and technical support
+
+## Technical Skills
+
 - Windows Operating Systems
-- IT Infrastructure and Technical Support
-- Multi-Branch IT Operations
-- Hardware Troubleshooting
-- Team Coordination and Operational Management
+- Hardware and Peripheral Configuration
+- Active Directory
+- Windows Server
+- Network Troubleshooting
+- SQL Server
+- Technical Documentation
+- IT Support and Operations
 
-Queue Management Infrastructure
+## Documentation
 
-A typical banking queue management environment includes:
+| Document | Description |
+|---|---|
+| [System Architecture](docs/system-architecture.md) | System structure and components |
+| [Kiosk Hardware Configuration](docs/kiosk-hardware-configuration.md) | Kiosk hardware and peripherals |
+| [Windows Deployment](docs/windows-deployment.md) | Windows installation and configuration |
+| [Active Directory & Windows Server](docs/active-directory-windows-server.md) | Server and user management |
+| [Branch IT Operations](docs/branch-it-operations.md) | Daily IT operations |
+| [Network Connectivity](docs/network-connectivity.md) | Network configuration and troubleshooting |
+| [SQL Server Basics](docs/sql-server-basics.md) | Basic database operations |
+| [Queue Management Workflow](docs/queue-management-workflow.md) | Queue management processes |
+| [Troubleshooting Case Studies](docs/troubleshooting-case-studies.md) | Technical issues and solutions |
 
-- Customer self-service ticket kiosks
-- Touchscreen monitors
-- Thermal ticket printers
-- Queue management software
-- Customer calling displays
-- Operator workstations
-- Centralized management and monitoring
+## Purpose
 
-Project Objectives
-
-- Improve customer service operations.
-- Maintain reliable queue management infrastructure.
-- Support daily operations across multiple branches.
-- Troubleshoot hardware and software issues.
-- Improve operational efficiency and system availability.
-
-Technical Environment
-
-- Windows 10 / Windows 11
-- Touchscreen Devices
-- Thermal Printers
-- Mini PCs and Industrial PCs
-- IT Hardware and Peripheral Integration
-
-Professional Focus
-
-IT Operations | Banking Technology | Queue Management | Kiosk Systems | Technical Support
-
----
-
-This repository is a professional portfolio demonstrating my knowledge and experience. All examples and documentation are independent of confidential banking systems and proprietary information.
+This repository serves as a technical portfolio demonstrating practical IT knowledge, infrastructure support experience, and technical documentation skills.
